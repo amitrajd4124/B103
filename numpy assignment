@@ -1,0 +1,196 @@
+# NumPy Practice Questions - Solutions (1 to 40)
+# Install NumPy if needed: pip install numpy
+
+import numpy as np
+
+# 1. Create a NumPy array from a list
+q1 = np.array([1, 2, 3, 4, 5])
+print("1.", q1)
+
+# 2. Access the element at index 2
+q2 = np.array([10, 20, 30, 40])[2]
+print("2.", q2)
+
+# 3. Integers from 1 to 10
+q3 = np.arange(1, 11)
+print("3.", q3)
+
+# 4. Array containing five zeros
+q4 = np.zeros(5, dtype=int)
+print("4.", q4)
+
+# 5. 3 x 3 array containing ones
+q5 = np.ones((3, 3), dtype=int)
+print("5.\n", q5)
+
+# 6. Shape of a 2D array
+q6 = np.array([[1, 2, 3], [4, 5, 6]])
+print("6.", q6.shape)
+
+# 7. Number of dimensions
+q7 = np.array([[1, 2], [3, 4], [5, 6]])
+print("7.", q7.ndim)
+
+# 8. Extract elements from index 1 to index 3 (inclusive)
+arr8 = np.array([10, 20, 30, 40, 50])
+q8 = arr8[1:4]
+print("8.", q8)
+
+# 9. Multiply every element by 10
+arr9 = np.array([1, 2, 3, 4, 5])
+q9 = arr9 * 10
+print("9.", q9)
+
+# 10. Sum, mean, maximum, and minimum
+arr10 = np.array([12, 5, 8, 20, 15])
+print("10. Sum:", np.sum(arr10))
+print("    Mean:", np.mean(arr10))
+print("    Maximum:", np.max(arr10))
+print("    Minimum:", np.min(arr10))
+
+# 11. Extract only even numbers
+arr11 = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
+q11 = arr11[arr11 % 2 == 0]
+print("11.", q11)
+
+# 12. Sort in ascending order
+q12 = np.sort(np.array([5, 2, 8, 1, 9, 3]))
+print("12.", q12)
+
+# 13. Indices of elements greater than 50
+arr13 = np.array([10, 60, 30, 80, 45, 90])
+q13 = np.where(arr13 > 50)[0]
+print("13.", q13)
+
+# 14. Reshape into a 2 x 3 array
+q14 = np.array([1, 2, 3, 4, 5, 6]).reshape(2, 3)
+print("14.\n", q14)
+
+# 15. Element-wise arithmetic operations
+a15 = np.array([1, 2, 3])
+b15 = np.array([4, 5, 6])
+print("15. Addition:", a15 + b15)
+print("    Subtraction:", a15 - b15)
+print("    Multiplication:", a15 * b15)
+print("    Division:", a15 / b15)
+
+# 16. Matrix multiplication
+a16 = np.array([[1, 2], [3, 4]])
+b16 = np.array([[5, 6], [7, 8]])
+q16 = np.matmul(a16, b16)
+print("16.\n", q16)
+
+# 17. Transpose of a matrix
+q17 = np.array([[1, 2, 3], [4, 5, 6]]).T
+print("17.\n", q17)
+
+# 18. Replace values greater than 3 with 100
+q18 = np.array([1, 2, 3, 4, 5])
+q18[q18 > 3] = 100
+print("18.", q18)
+
+# 19. Create a 5 x 5 array (1 to 25); extract second row and third column
+arr19 = np.arange(1, 26).reshape(5, 5)
+print("19. Array:\n", arr19)
+print("    Second row:", arr19[1, :])
+print("    Third column:", arr19[:, 2])
+
+# 20. Row sums, column sums, overall mean, and values greater than 45
+arr20 = np.array([[10, 20, 30], [40, 50, 60], [70, 80, 90]])
+print("20. Row sums:", np.sum(arr20, axis=1))
+print("    Column sums:", np.sum(arr20, axis=0))
+print("    Overall mean:", np.mean(arr20))
+print("    Elements greater than 45:", arr20[arr20 > 45])
+
+# 21. All even numbers from 2 to 20
+q21 = np.arange(2, 21, 2)
+print("21.", q21)
+
+# 22. Ten equally spaced values between 0 and 1
+q22 = np.linspace(0, 1, 10)
+print("22.", q22)
+
+# 23. Index of the maximum value
+arr23 = np.array([3, 7, 2, 9, 4, 8])
+q23 = np.argmax(arr23)
+print("23.", q23)
+
+# 24. Reverse an array
+arr24 = np.array([10, 20, 30, 40, 50])
+q24 = arr24[::-1]
+print("24.", q24)
+
+# 25. Unique values
+q25 = np.unique(np.array([1, 2, 2, 3, 4, 4, 5]))
+print("25.", q25)
+
+# 26. Count elements greater than 25
+arr26 = np.array([10, 30, 15, 40, 25, 50])
+q26 = np.count_nonzero(arr26 > 25)
+print("26.", q26)
+
+# 27. Convert a 1D array into a 3 x 3 array
+q27 = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9]).reshape(3, 3)
+print("27.\n", q27)
+
+# 28. Flatten a 2D array into 1D
+q28 = np.array([[1, 2], [3, 4], [5, 6]]).flatten()
+print("28.", q28)
+
+# 29. Concatenate two arrays
+a29 = np.array([1, 2, 3])
+b29 = np.array([4, 5, 6])
+q29 = np.concatenate((a29, b29))
+print("29.", q29)
+
+# 30. Split an array into three equal parts
+arr30 = np.array([1, 2, 3, 4, 5, 6])
+q30 = np.split(arr30, 3)
+print("30.", q30)
+
+# 31. Standard deviation
+q31 = np.std(np.array([10, 20, 30, 40, 50]))
+print("31.", q31)
+
+# 32. Variance
+q32 = np.var(np.array([2, 4, 6, 8, 10]))
+print("32.", q32)
+
+# 33. Cumulative sum
+arr33 = np.array([1, 2, 3, 4, 5])
+q33 = np.cumsum(arr33)
+print("33.", q33)
+
+# 34. Cumulative product
+arr34 = np.array([1, 2, 3, 4, 5])
+q34 = np.cumprod(arr34)
+print("34.", q34)
+
+# 35. Replace all odd numbers with -1
+q35 = np.array([1, 2, 3, 4, 5, 6, 7])
+q35[q35 % 2 != 0] = -1
+print("35.", q35)
+
+# 36. Maximum value in each row
+arr36 = np.array([[1, 5, 3], [8, 2, 6], [4, 9, 7]])
+q36 = np.max(arr36, axis=1)
+print("36.", q36)
+
+# 37. Minimum value in each column
+arr37 = np.array([[5, 2, 8], [1, 7, 3], [6, 4, 9]])
+q37 = np.min(arr37, axis=0)
+print("37.", q37)
+
+# 38. 4 x 4 identity matrix
+q38 = np.eye(4, dtype=int)
+print("38.\n", q38)
+
+# 39. 3 x 3 matrix of random integers from 1 to 20 (inclusive)
+q39 = np.random.randint(1, 21, size=(3, 3))
+print("39.\n", q39)
+
+# 40. Find common elements in two arrays
+a40 = np.array([1, 2, 3, 4, 5])
+b40 = np.array([3, 4, 5, 6, 7])
+q40 = np.intersect1d(a40, b40)
+print("40.", q40)
